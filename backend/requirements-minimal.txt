@@ -1,0 +1,10 @@
+# Minimal requirements for testing
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+sqlalchemy
+
+
+
+
